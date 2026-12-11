@@ -1,0 +1,17 @@
+"""이것이 코딩 테스트다 3장 실전 문제: 숫자 카드 게임."""
+
+def main():
+    n, m = map(int, input().split())
+
+    answer = 0
+    for i in range(n):
+        cards = list(map(int,input().split()))
+        min_num = 10001
+        for num in cards:
+            min_num = min(min_num,num)
+        answer = max(answer, min_num)
+
+    print(answer)
+
+if __name__ == "__main__":
+    main()
