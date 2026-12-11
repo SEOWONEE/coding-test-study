@@ -8,7 +8,7 @@
 
 | 문제 | 풀이 파일 | 상태 |
 | --- | --- | --- |
-| 큰 수의 법칙 | [01_law_of_large_numbers.py](01_law_of_large_numbers.py) | 미시도 |
+| 큰 수의 법칙 | [01_law_of_large_numbers.py](01_law_of_large_numbers.py) | 독립 풀이 |
 | 숫자 카드 게임 | [02_number_card_game.py](02_number_card_game.py) | 미시도 |
 | 1이 될 때까지 | [03_until_one.py](03_until_one.py) | 미시도 |
 
