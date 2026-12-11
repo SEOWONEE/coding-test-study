@@ -6,22 +6,22 @@
 
 ## 책의 실전 문제
 
-| 문제 | 풀이 파일 | 상태 |
+| 문제 | 문제 폴더 | 상태 |
 | --- | --- | --- |
-| 큰 수의 법칙 | [01_law_of_large_numbers.py](01_law_of_large_numbers.py) | 독립 풀이 |
-| 숫자 카드 게임 | [02_number_card_game.py](02_number_card_game.py) | 미시도 |
-| 1이 될 때까지 | [03_until_one.py](03_until_one.py) | 미시도 |
+| 큰 수의 법칙 | [폴더 열기](01_law_of_large_numbers/) | 독립 풀이 |
+| 숫자 카드 게임 | [폴더 열기](02_number_card_game/) | 미시도 |
+| 1이 될 때까지 | [폴더 열기](03_until_one/) | 미시도 |
 
 상태는 `미시도`, `재풀이 필요`, `독립 풀이` 중 하나로 표시한다.
 
 ## 첫 풀이 시작하기
 
-표에서 풀 문제의 파일을 열고 풀이를 작성한다. 세 파일 모두 입력을 읽는 코드가 들어 있다.
+표에서 문제 폴더를 열면 첫 풀이인 `solution_01.py`가 나온다. 같은 문제를 다른 방식으로 풀면 같은 폴더에 `solution_02.py`, `solution_03.py`처럼 추가한다.
 
-파이썬을 설치한 Windows에서 이 폴더를 터미널로 열고 실행한다. 아래는 큰 수의 법칙을 실행하는 예시다. 다른 문제는 명령에서 파일명만 바꾼다.
+Windows에서 첫 풀이를 실행하려면 VS Code로 해당 문제 폴더를 열고 터미널에서 아래 명령을 실행한다.
 
 ```powershell
-py 01_law_of_large_numbers.py
+py solution_01.py
 ```
 
 ## PART 03 연습
