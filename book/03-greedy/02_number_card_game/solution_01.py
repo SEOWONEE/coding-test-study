@@ -1,12 +1,12 @@
-"""이것이 코딩 테스트다 3장 실전 문제: 숫자 카드 게임."""
-
-
 def main():
     n, m = map(int, input().split())
     cards = [list(map(int, input().split())) for _ in range(n)]
 
-    # 여기에 풀이를 작성하고 결과를 print()로 출력한다.
+    answer = 0
+    for x in cards:
+        answer = min(x) if min(x) > answer else answer
 
+    print(answer)
 
 if __name__ == "__main__":
     main()
