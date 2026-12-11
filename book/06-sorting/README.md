@@ -8,11 +8,13 @@
 
 ## 책의 실전 문제
 
-- [ ] [위에서 아래로](01_descending_sort.py)
-- [ ] [성적이 낮은 순서로 학생 출력하기](02_sort_students_by_score.py)
-- [ ] [두 배열의 원소 교체](03_swap_array_elements.py)
+| 문제 | 문제 폴더 | 상태 |
+| --- | --- | --- |
+| 위에서 아래로 | [폴더 열기](01_descending_sort/) | 미시도 |
+| 성적이 낮은 순서로 학생 출력하기 | [폴더 열기](02_sort_students_by_score/) | 미시도 |
+| 두 배열의 원소 교체 | [폴더 열기](03_swap_array_elements/) | 미시도 |
 
-각 파일에서 입력을 읽는 코드를 확인하고, 주석 아래에 풀이를 작성한다.
+문제 폴더를 열고 `solution_01.py`에 첫 풀이를 작성한다. 같은 문제의 다른 풀이는 해당 폴더에 `solution_02.py`, `solution_03.py`처럼 추가한다.
 
 ## PART 03 연습
 
