@@ -7,7 +7,7 @@ def main():
     while True:
         if n == 1:
             break
-
+            
         if n % k == 0:
             n //= k
             answer += 1
