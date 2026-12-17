@@ -1,1 +1,58 @@
+# 내 답안 (9분 58초)
+N = int(input())
+plan = list(input().split())
+
+idx = [1,1]
+
+for x in plan:
+    if x == 'R' and idx[1] + 1 <= N:
+        idx[1] += 1
+    elif x == 'L' and idx[1] - 1 >= 1:
+        idx[1] -= 1
+    elif x == 'U' and idx[0] - 1 >= 1:
+        idx[0] -= 1
+    elif x == 'D' and idx[0] + 1 <= N:
+        idx[0] += 1
+print(idx[0], idx[1])
+
+# 교재 풀이
+'''
+n = int(input())
+x, y = 1, 1
+plans = input().split()
+
+dx = [0, 0, -1, 1] # 상하
+dy = [-1, 1, 0, 0] # 좌우
+move_types = ['L', 'R', 'U', 'D']
+
+for p in plans:
+    for i in range(len(move_types)):
+        if p == move_types[i]:
+            nx = x + dx[i]
+            ny = y + dy[i]
+    if nx < 1 or ny < 1 or nx > n or ny > n:
+        continue
+    x, y = nx, ny
+
+print(x, y)
+'''
+# 방향키 딕셔너리 활용법
+'''
+n = int(input())
+x, y = 1, 1
+plans = input().split()
+
+directions = {'L': (0, -1), 'R': (0, 1), 'U': (-1, 0), 'D': (1, 0)}
+
+for p in plans:
+    dx, dy = directions[p]
+    nx = x + dx
+    ny = y + dy
+        
+    if 1 <= nx <= n and 1 <= ny <= n:
+        x, y = nx, ny
+
+print(x, y)
+'''
+
 
