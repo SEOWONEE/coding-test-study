@@ -1,0 +1,77 @@
+# 내 답안 (34분 53초)
+# n이 0일때 cnt 먼저 계산
+'''
+n = 0
+
+cnt = 0
+h = 0
+
+while h <= n:
+    m = 0
+    if '3' in str(h):
+        cnt += 3600
+    while m < 60:
+        if '3' in str(m):
+            cnt += 60
+        else:
+            cnt += 15
+        m += 1
+    h += 1
+
+print(cnt) 
+'''
+# 시간에 3이 포함되면 한시간 전체를 세어주고 3이 포함되지 않으면 위에서 계산한 1575를 더하면 됨
+'''
+n = int(input())
+
+cnt = 0
+h = 0
+
+
+while h <= n:
+    if '3' in str(h):
+        cnt += 3600
+    else:
+        cnt += 1575
+    
+    h += 1
+
+print(cnt)
+'''
+# 내 답안 2
+'''
+n = int(input())
+
+cnt = 0
+h = 0
+
+while h <= n:
+    m = 0
+    if '3' in str(h):
+        cnt += 3600
+    else:
+        while m < 60:
+            if '3' in str(m):
+                cnt += 60
+            else:
+                cnt += 15
+            m += 1
+    
+    h += 1
+
+print(cnt)
+
+'''
+# 교재 모범답안
+'''
+h = int(input())
+
+cnt = 0
+for i in range(h+1):
+    for j in range(60):
+        for k in range(60):
+            if '3' in str(i) + str(j) + str(k):
+                cnt += 1
+
+print(cnt)
+'''
