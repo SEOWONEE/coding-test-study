@@ -7,7 +7,6 @@ def main():
     directions = [(-1,-2), (1,-2), (-1,2), (1,2), (-2,1), (-2,-1), (2,1), (2,-1)]
 
     for dx, dy in directions:
-        nx, ny = 0, 0
         nx = int(position[1]) + dx
         ny = int(col[position[0]] + dy)
 
