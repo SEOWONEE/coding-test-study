@@ -9,7 +9,6 @@ def main():
     directions = [(-1,-2), (1,-2), (-1,2), (1,2), (-2,1), (-2,-1), (2,1), (2,-1)]
 
     for dx, dy in directions:
-        nx, ny = 0, 0
         nx = x + dx
         ny = y + dy
 
